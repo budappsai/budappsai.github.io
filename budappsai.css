@@ -912,3 +912,10 @@ section{padding:60px 0 68px}
 .heros-grille{min-height:min(540px,calc(100dvh - 180px))}
 .heros-noeud+section{padding-top:28px}
 @media (max-width:760px){section{padding:44px 0 52px}.page-tete{padding:44px 0 8px}}
+
+/* 15/12/2026 : deux bulles sous les boutons de l'accueil */
+.raccourcis{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.raccourci{display:inline-flex;align-items:center;height:34px;padding:0 16px;border-radius:999px;font-size:14px;font-weight:600;color:var(--lilas);border:1px solid rgba(91,60,201,.25);background:rgba(91,60,201,.06);transition:background .2s,border-color .2s,transform .2s}
+.raccourci:hover{background:rgba(91,60,201,.12);border-color:var(--lilas);transform:translateY(-1px)}
+.raccourci:active{transform:translateY(0)}
+.heros-texte .raccourcis{justify-content:flex-start}

@@ -919,3 +919,19 @@ section{padding:60px 0 68px}
 .raccourci:hover{background:rgba(91,60,201,.12);border-color:var(--lilas);transform:translateY(-1px)}
 .raccourci:active{transform:translateY(0)}
 .heros-texte .raccourcis{justify-content:flex-start}
+
+/* Badges Claude Academy (pied de page) */
+.badges-ac{margin:48px 0 0;padding-top:32px;border-top:1px solid var(--bord)}
+.badges-ac h4{margin:0 0 18px;font-size:14px;font-weight:500;letter-spacing:0;text-transform:none;color:var(--texte)}
+.badges-ac ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.badges-ac li{margin:0}
+.badges-ac a{display:block;position:relative;border-radius:12px;overflow:hidden;line-height:0;transition:transform .2s ease,box-shadow .2s ease}
+.badges-ac img{display:block;width:100%;height:auto}
+.badges-ac .vu{position:absolute;left:0;right:0;bottom:0;padding:18px 8px 8px;line-height:1.2;text-align:center;font-size:12px;color:#fff;background:linear-gradient(0deg,rgba(0,0,0,.55),rgba(0,0,0,0));opacity:0;transition:opacity .2s ease}
+.badges-ac a:hover,.badges-ac a:focus-visible{transform:translateY(-2px);box-shadow:0 8px 22px rgba(0,0,0,.18)}
+.badges-ac a:hover .vu,.badges-ac a:focus-visible .vu{opacity:1}
+.badges-ac a:focus-visible{outline:2px solid var(--texte);outline-offset:3px}
+.badges-ac p{margin:16px 0 0;font-size:13px;line-height:1.6;color:var(--texte3);max-width:640px}
+@media (max-width:900px){.badges-ac ul{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:520px){.badges-ac ul{grid-template-columns:repeat(2,1fr)}}
+@media (prefers-reduced-motion:reduce){.badges-ac a,.badges-ac .vu{transition:none}}

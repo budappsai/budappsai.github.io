@@ -935,3 +935,11 @@ section{padding:60px 0 68px}
 @media (max-width:900px){.badges-ac ul{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:520px){.badges-ac ul{grid-template-columns:repeat(2,1fr)}}
 @media (prefers-reduced-motion:reduce){.badges-ac a,.badges-ac .vu{transition:none}}
+
+/* Réseaux (pied de page) */
+.pied .reseaux{display:flex;gap:10px;margin-top:18px}
+.pied .reseaux li{margin:0}
+.pied .reseaux a{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:10px;border:1px solid var(--bord);color:var(--texte2);transition:color .2s ease,border-color .2s ease,transform .2s ease}
+.pied .reseaux a:hover,.pied .reseaux a:focus-visible{color:var(--texte);border-color:var(--texte3);transform:translateY(-2px)}
+.pied .reseaux a:focus-visible{outline:2px solid var(--texte);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.pied .reseaux a{transition:none}}
